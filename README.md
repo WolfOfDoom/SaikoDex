@@ -1,17 +1,15 @@
-# saikotilin
+# SaikoDex - Flutter Pokédex 📱
 
-A new Flutter project.
+App desarrollada en Flutter para consultar información de Pokémon consumiendo la PokeAPI en tiempo real.
 
-## Getting Started
+## Funcionalidades ✨
+* **Splash Screen:** Pantalla de inicio con temática de Sinnoh (Arceus) y duración de 5 segundos. 🏔️
+* **Buscador:** Permite buscar Pokémon por nombre o por su ID. 🔍
+* **Información detallada:** Muestra el nombre, imagen oficial, tipos, altura (m) y peso (kg). 📊
+* **Interfaz:** Diseño estilizado en modo oscuro para facilitar la lectura. 🌙
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tecnologías utilizadas 🛠️
+* **Lenguaje:** Dart 🎯
+* **Framework:** Flutter 🚀
+* **Peticiones HTTP:** Paquete `http` para el consumo de la API. 🌐
+* **Arquitectura:** Organización por carpetas (models, services, screens). 📁
